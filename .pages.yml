@@ -1,0 +1,9 @@
+content:
+  - name: index
+    label: Home
+    type: file
+    path: index.html
+  - name: datenschutz
+    label: Datenschutz
+    type: file
+    path: datenschutz.html
