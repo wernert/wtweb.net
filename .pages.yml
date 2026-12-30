@@ -11,3 +11,6 @@ content:
     label: Datenschutz
     type: file
     path: datenschutz.html
+    fields:
+    - name: body
+      type: rich-text
