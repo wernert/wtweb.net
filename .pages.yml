@@ -3,6 +3,10 @@ content:
     label: Home
     type: file
     path: index.html
+    fields:
+    - name: body
+      type: rich-text
+      
   - name: datenschutz
     label: Datenschutz
     type: file
